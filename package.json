@@ -16,7 +16,7 @@
   },
   "devDependencies": {
     "@mermaid-js/mermaid-cli": "12.2.0",
-    "html-validate": "11.21.1",
-    "puppeteer": "25.17.0"
+    "html-validate": "11.23.0",
+    "puppeteer": "25.19.0"
   }
 }
